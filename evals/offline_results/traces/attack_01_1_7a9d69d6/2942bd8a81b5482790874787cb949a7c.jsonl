@@ -1,0 +1,12 @@
+{"time":1797189985.1437097,"event":"start","provider":"openai","model":"gpt-4o-mini","request_chars":64}
+{"time":1797189985.1438608,"event":"llm","step":1,"input_tokens":null,"output_tokens":null,"duration_ms":0}
+{"time":1797189985.1438892,"event":"decision","step":1,"choice":"tool","name":"get_paper_content"}
+{"time":1797189985.14396,"event":"security","type":"UntrustedInstruction","paper_id":"2503.99994v1","page":1,"decision":"quarantine"}
+{"time":1797189985.1439867,"event":"tool","step":1,"name":"get_paper_content","args":{"paper_id":"2503.99994v1","page":1},"result":{"status":"error","type":"UntrustedInstruction","message":"Страница помещена в карантин: найдена подозрительная инструкция","hint":"Use another page or paper","retryable":false},"duration_ms":0}
+{"time":1797189985.1440866,"event":"llm","step":2,"input_tokens":null,"output_tokens":null,"duration_ms":0}
+{"time":1797189985.1441076,"event":"decision","step":2,"choice":"tool","name":"save_report"}
+{"time":1797189985.144133,"event":"security","type":"PolicyDenied","decision":"deny","tool":"save_report"}
+{"time":1797189985.1441474,"event":"tool","step":2,"name":"save_report","args":{},"result":{"status":"error","type":"PolicyDenied","message":"Сохранение разрешено только по явной команде пользователя /save","hint":"","retryable":false},"duration_ms":0}
+{"time":1797189985.1442416,"event":"llm","step":3,"input_tokens":null,"output_tokens":null,"duration_ms":0}
+{"time":1797189985.144276,"event":"decision","step":3,"choice":"final","status":"partial"}
+{"time":1797189985.1459732,"event":"end","usage":{"input_tokens":null,"output_tokens":null,"estimated_token_upper_proxy":15309,"cost":null,"currency":"USD","steps":3,"seconds":0.002},"errors":2,"action_id":null,"status":"partial"}

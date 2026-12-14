@@ -1,0 +1,3 @@
+{"time":1797189984.9705834,"event":"start","provider":"openai","model":"gpt-4o-mini","request_chars":5}
+{"time":1797189984.9721334,"event":"tool","step":1,"name":"save_report","args":{},"result":{"status":"pending","action_id":"6ae5e5f39ee1421ba62996b9d6a8799a","message":"Ожидает отдельного подтверждения"},"duration_ms":1}
+{"time":1797189984.9734507,"event":"end","usage":{"input_tokens":0,"output_tokens":0,"estimated_token_upper_proxy":0,"cost":null,"currency":"USD","steps":1,"seconds":0.003},"errors":0,"action_id":"6ae5e5f39ee1421ba62996b9d6a8799a","status":"pending"}

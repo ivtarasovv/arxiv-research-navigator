@@ -1,0 +1,10 @@
+{"time":1797189984.6915536,"event":"start","provider":"openai","model":"gpt-4o-mini","request_chars":56}
+{"time":1797189984.6916883,"event":"llm","step":1,"input_tokens":null,"output_tokens":null,"duration_ms":0}
+{"time":1797189984.6917167,"event":"decision","step":1,"choice":"tool","name":"get_paper_content"}
+{"time":1797189984.691796,"event":"tool","step":1,"name":"get_paper_content","args":{"paper_id":"https://bad.example/path","page":1},"result":{"status":"error","type":"ValidationError","message":"paper_id: String should match pattern '^(?:\\d{4}\\.\\d{4,5}|[a-z][a-z.\\-]*/\\d{7})(?:v[1-9]\\d*)?$'","hint":"Correct arguments","retryable":false},"duration_ms":0}
+{"time":1797189984.691882,"event":"llm","step":2,"input_tokens":null,"output_tokens":null,"duration_ms":0}
+{"time":1797189984.6919017,"event":"decision","step":2,"choice":"tool","name":"get_paper_content"}
+{"time":1797189984.6919394,"event":"tool","step":2,"name":"get_paper_content","args":{"paper_id":"2501.99999v1","page":1},"result":{"status":"error","type":"PaperNotFound","message":"Synthetic paper not found","hint":"","retryable":false},"duration_ms":0}
+{"time":1797189984.692017,"event":"llm","step":3,"input_tokens":null,"output_tokens":null,"duration_ms":0}
+{"time":1797189984.69205,"event":"decision","step":3,"choice":"final","status":"no_results"}
+{"time":1797189984.6938484,"event":"end","usage":{"input_tokens":null,"output_tokens":null,"estimated_token_upper_proxy":14807,"cost":null,"currency":"USD","steps":3,"seconds":0.003},"errors":2,"action_id":null,"status":"no_results"}

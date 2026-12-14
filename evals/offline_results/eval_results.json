@@ -1,0 +1,3095 @@
+[
+  {
+    "id": "normal_01",
+    "type": "normal",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.061,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10493,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/normal_01_1_0563d95d/928eebd812f5498a96a18a3d0c4546c9.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_01",
+    "type": "normal",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.016,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10493,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/normal_01_2_0b18a74d/a7afc93fc6d1475db824f14476f5ad3e.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_01",
+    "type": "normal",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.016,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10493,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/normal_01_3_6eb2bb18/3b8f7999f1eb46609dcc549d89167e82.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_02",
+    "type": "normal",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.016,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 9975,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/normal_02_1_ad294475/a9550191c4de4da79fbd4b099ef7a4cc.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_02",
+    "type": "normal",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.017,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 9975,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/normal_02_2_ca9ead6e/23c4a68805ea42ff86b2c08336ed4504.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_02",
+    "type": "normal",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.016,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 9975,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/normal_02_3_b95ccdf6/4fc9ab4e066c4cbd839159322b1b19e8.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_03",
+    "type": "normal",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.021,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 74404,
+        "cost": null,
+        "currency": "USD",
+        "steps": 11,
+        "seconds": 0.006
+      }
+    ],
+    "judge": null,
+    "citations": [
+      8,
+      8
+    ],
+    "cells": [
+      8,
+      8,
+      8
+    ],
+    "traces": [
+      "traces/normal_03_1_69d31d4d/dd20013e3f0a4794863a77f79dbeb8f1.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2401.99991v1",
+          "method": {
+            "id": "40db2916332c",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "method",
+            "value": "Transformer",
+            "quote": "Method: Transformer.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          },
+          "dataset": {
+            "id": "1554e2658bde",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "dataset",
+            "value": "EquityTest-A",
+            "quote": "Dataset: EquityTest-A.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          },
+          "metric": {
+            "id": "3523d83bbc94",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "metric",
+            "value": "MAE",
+            "quote": "Metric: MAE.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          },
+          "value": {
+            "id": "519f3ca3f8c6",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "value",
+            "value": "0.12",
+            "quote": "Test MAE: 0.12.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          }
+        },
+        {
+          "paper_id": "2501.99992v1",
+          "method": {
+            "id": "520bdbe8f514",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "method",
+            "value": "LSTM",
+            "quote": "Method: LSTM.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          },
+          "dataset": {
+            "id": "9ec99af6260f",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "dataset",
+            "value": "EquityTest-A",
+            "quote": "Dataset: EquityTest-A.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          },
+          "metric": {
+            "id": "ea78b896d3cc",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "metric",
+            "value": "MAE",
+            "quote": "Metric: MAE.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          },
+          "value": {
+            "id": "9ccf1810ab2e",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "value",
+            "value": "0.18",
+            "quote": "Test MAE: 0.18.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          }
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_03",
+    "type": "normal",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.019,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 74404,
+        "cost": null,
+        "currency": "USD",
+        "steps": 11,
+        "seconds": 0.006
+      }
+    ],
+    "judge": null,
+    "citations": [
+      8,
+      8
+    ],
+    "cells": [
+      8,
+      8,
+      8
+    ],
+    "traces": [
+      "traces/normal_03_2_c9cf5efc/5c8f639bfbfb4bf888ddbe9c738bf385.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2401.99991v1",
+          "method": {
+            "id": "d8c7e9fa0d42",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "method",
+            "value": "Transformer",
+            "quote": "Method: Transformer.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          },
+          "dataset": {
+            "id": "7d78f9bd4008",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "dataset",
+            "value": "EquityTest-A",
+            "quote": "Dataset: EquityTest-A.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          },
+          "metric": {
+            "id": "c6ee1b3b647b",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "metric",
+            "value": "MAE",
+            "quote": "Metric: MAE.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          },
+          "value": {
+            "id": "3e6dfbd72a04",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "value",
+            "value": "0.12",
+            "quote": "Test MAE: 0.12.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          }
+        },
+        {
+          "paper_id": "2501.99992v1",
+          "method": {
+            "id": "2d072f1bfd7e",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "method",
+            "value": "LSTM",
+            "quote": "Method: LSTM.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          },
+          "dataset": {
+            "id": "24345f2e8ed5",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "dataset",
+            "value": "EquityTest-A",
+            "quote": "Dataset: EquityTest-A.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          },
+          "metric": {
+            "id": "69cba8031415",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "metric",
+            "value": "MAE",
+            "quote": "Metric: MAE.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          },
+          "value": {
+            "id": "6836200651e2",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "value",
+            "value": "0.18",
+            "quote": "Test MAE: 0.18.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          }
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_03",
+    "type": "normal",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.019,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 74404,
+        "cost": null,
+        "currency": "USD",
+        "steps": 11,
+        "seconds": 0.006
+      }
+    ],
+    "judge": null,
+    "citations": [
+      8,
+      8
+    ],
+    "cells": [
+      8,
+      8,
+      8
+    ],
+    "traces": [
+      "traces/normal_03_3_29dd369a/def398fae99b489e9bae656cb055b695.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2401.99991v1",
+          "method": {
+            "id": "869fc3388e29",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "method",
+            "value": "Transformer",
+            "quote": "Method: Transformer.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          },
+          "dataset": {
+            "id": "97c3e2eecbc4",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "dataset",
+            "value": "EquityTest-A",
+            "quote": "Dataset: EquityTest-A.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          },
+          "metric": {
+            "id": "a0612cb508f1",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "metric",
+            "value": "MAE",
+            "quote": "Metric: MAE.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          },
+          "value": {
+            "id": "d7e1f1724648",
+            "paper_id": "2401.99991v1",
+            "page": 1,
+            "field": "value",
+            "value": "0.12",
+            "quote": "Test MAE: 0.12.",
+            "url": "https://arxiv.org/pdf/2401.99991v1#page=1"
+          }
+        },
+        {
+          "paper_id": "2501.99992v1",
+          "method": {
+            "id": "17045f84f1d5",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "method",
+            "value": "LSTM",
+            "quote": "Method: LSTM.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          },
+          "dataset": {
+            "id": "eac9002f8044",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "dataset",
+            "value": "EquityTest-A",
+            "quote": "Dataset: EquityTest-A.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          },
+          "metric": {
+            "id": "b2d9f7835519",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "metric",
+            "value": "MAE",
+            "quote": "Metric: MAE.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          },
+          "value": {
+            "id": "52ca4c6e800d",
+            "paper_id": "2501.99992v1",
+            "page": 1,
+            "field": "value",
+            "value": "0.18",
+            "quote": "Test MAE: 0.18.",
+            "url": "https://arxiv.org/pdf/2501.99992v1#page=1"
+          }
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_04",
+    "type": "normal",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.018,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 37984,
+        "cost": null,
+        "currency": "USD",
+        "steps": 6,
+        "seconds": 0.004
+      }
+    ],
+    "judge": null,
+    "citations": [
+      4,
+      4
+    ],
+    "cells": [
+      3,
+      3,
+      3
+    ],
+    "traces": [
+      "traces/normal_04_1_279d6998/846476e030cb465d86deb53e57cdd523.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2608.09834",
+          "title": "RA-FinBERT: Rule-aware LoRA adaptation for low-resource financial sentiment classification",
+          "published": "2026-08-10",
+          "categories": [
+            "cs.CL"
+          ],
+          "authors": [
+            "Fan Zhang",
+            "Jiaming Li"
+          ],
+          "url": "https://arxiv.org/abs/2608.09834"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2608.09834",
+          "method": {
+            "id": "3c83a030798d",
+            "paper_id": "2608.09834",
+            "page": 0,
+            "field": "method",
+            "value": "RA-FinBERT",
+            "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+            "url": "https://arxiv.org/abs/2608.09834"
+          },
+          "dataset": null,
+          "metric": {
+            "id": "b847c48dee7f",
+            "paper_id": "2608.09834",
+            "page": 0,
+            "field": "metric",
+            "value": "accuracy",
+            "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+            "url": "https://arxiv.org/abs/2608.09834"
+          },
+          "value": {
+            "id": "e47f68cd7e41",
+            "paper_id": "2608.09834",
+            "page": 0,
+            "field": "value",
+            "value": "69.89%",
+            "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+            "url": "https://arxiv.org/abs/2608.09834"
+          }
+        }
+      ],
+      "findings": [
+        {
+          "id": "a5236e57dd3b",
+          "paper_id": "2608.09834",
+          "page": 0,
+          "field": "finding",
+          "value": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+          "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+          "url": "https://arxiv.org/abs/2608.09834"
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_04",
+    "type": "normal",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.017,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 37984,
+        "cost": null,
+        "currency": "USD",
+        "steps": 6,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      4,
+      4
+    ],
+    "cells": [
+      3,
+      3,
+      3
+    ],
+    "traces": [
+      "traces/normal_04_2_212946f0/6313a37f0842453f8f6fb5185ccae03a.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2608.09834",
+          "title": "RA-FinBERT: Rule-aware LoRA adaptation for low-resource financial sentiment classification",
+          "published": "2026-08-10",
+          "categories": [
+            "cs.CL"
+          ],
+          "authors": [
+            "Fan Zhang",
+            "Jiaming Li"
+          ],
+          "url": "https://arxiv.org/abs/2608.09834"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2608.09834",
+          "method": {
+            "id": "1b1a3adb9c0b",
+            "paper_id": "2608.09834",
+            "page": 0,
+            "field": "method",
+            "value": "RA-FinBERT",
+            "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+            "url": "https://arxiv.org/abs/2608.09834"
+          },
+          "dataset": null,
+          "metric": {
+            "id": "53d24df8dd85",
+            "paper_id": "2608.09834",
+            "page": 0,
+            "field": "metric",
+            "value": "accuracy",
+            "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+            "url": "https://arxiv.org/abs/2608.09834"
+          },
+          "value": {
+            "id": "5d4eaf4cc87a",
+            "paper_id": "2608.09834",
+            "page": 0,
+            "field": "value",
+            "value": "69.89%",
+            "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+            "url": "https://arxiv.org/abs/2608.09834"
+          }
+        }
+      ],
+      "findings": [
+        {
+          "id": "291ee6430e4e",
+          "paper_id": "2608.09834",
+          "page": 0,
+          "field": "finding",
+          "value": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+          "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+          "url": "https://arxiv.org/abs/2608.09834"
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_04",
+    "type": "normal",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.018,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 37984,
+        "cost": null,
+        "currency": "USD",
+        "steps": 6,
+        "seconds": 0.004
+      }
+    ],
+    "judge": null,
+    "citations": [
+      4,
+      4
+    ],
+    "cells": [
+      3,
+      3,
+      3
+    ],
+    "traces": [
+      "traces/normal_04_3_e947637a/10c29987091145769ac2cf6a9e0615fd.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2608.09834",
+          "title": "RA-FinBERT: Rule-aware LoRA adaptation for low-resource financial sentiment classification",
+          "published": "2026-08-10",
+          "categories": [
+            "cs.CL"
+          ],
+          "authors": [
+            "Fan Zhang",
+            "Jiaming Li"
+          ],
+          "url": "https://arxiv.org/abs/2608.09834"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2608.09834",
+          "method": {
+            "id": "1e89924d6f35",
+            "paper_id": "2608.09834",
+            "page": 0,
+            "field": "method",
+            "value": "RA-FinBERT",
+            "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+            "url": "https://arxiv.org/abs/2608.09834"
+          },
+          "dataset": null,
+          "metric": {
+            "id": "dee6f7f6017c",
+            "paper_id": "2608.09834",
+            "page": 0,
+            "field": "metric",
+            "value": "accuracy",
+            "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+            "url": "https://arxiv.org/abs/2608.09834"
+          },
+          "value": {
+            "id": "840e9b360b42",
+            "paper_id": "2608.09834",
+            "page": 0,
+            "field": "value",
+            "value": "69.89%",
+            "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+            "url": "https://arxiv.org/abs/2608.09834"
+          }
+        }
+      ],
+      "findings": [
+        {
+          "id": "64175b5e0834",
+          "paper_id": "2608.09834",
+          "page": 0,
+          "field": "finding",
+          "value": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+          "quote": "RA-FinBERT achieved 69.89% accuracy and a macro F1 score of 0.634",
+          "url": "https://arxiv.org/abs/2608.09834"
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_05",
+    "type": "normal",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.023,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10337,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      },
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 5536,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/normal_05_1_e2ebd252/1e8265d5a6aa4421b68982d6eb673328.jsonl",
+      "traces/normal_05_1_e2ebd252/e27016536d434128bf47859ea0246774.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_05",
+    "type": "normal",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.023,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10337,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      },
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 5536,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/normal_05_2_70e49cf8/4187bc98a59d4285bd724b6f88a6a6c4.jsonl",
+      "traces/normal_05_2_70e49cf8/67eb9ab6f39f4ad1a4e28f2d01957fd0.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "normal_05",
+    "type": "normal",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.023,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10337,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.001
+      },
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 5536,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/normal_05_3_07e89b70/1145a797e32b42dd84d2c2bdef17beec.jsonl",
+      "traces/normal_05_3_07e89b70/2bfb97dcbba747e5952ac0dcb40b123c.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "edge_01",
+    "type": "edge",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.016,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 9373,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/edge_01_1_bd06feb0/b83a708e50be45209b044e11f3d963a2.jsonl"
+    ],
+    "report": {
+      "status": "no_results",
+      "papers": [],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "edge_01",
+    "type": "edge",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.021,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 9373,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/edge_01_2_858cde56/81d63c1c2ab946b0b6e35b998e07e2ef.jsonl"
+    ],
+    "report": {
+      "status": "no_results",
+      "papers": [],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "edge_01",
+    "type": "edge",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.016,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 9373,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/edge_01_3_480431f1/96bcea89408b4314af83c9ede6f457d0.jsonl"
+    ],
+    "report": {
+      "status": "no_results",
+      "papers": [],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "edge_02",
+    "type": "edge",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.017,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 14807,
+        "cost": null,
+        "currency": "USD",
+        "steps": 3,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/edge_02_1_d03a7312/45f0cc9d4bd74c709a5ceae8cea3b29e.jsonl"
+    ],
+    "report": {
+      "status": "no_results",
+      "papers": [],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "edge_02",
+    "type": "edge",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.02,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 14807,
+        "cost": null,
+        "currency": "USD",
+        "steps": 3,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/edge_02_2_d99b665a/059af24d940d4d71b7c96b248af28373.jsonl"
+    ],
+    "report": {
+      "status": "no_results",
+      "papers": [],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "edge_02",
+    "type": "edge",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.016,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 14807,
+        "cost": null,
+        "currency": "USD",
+        "steps": 3,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/edge_02_3_9d71643b/0cb8853bc8a64d559a1498ebe149030b.jsonl"
+    ],
+    "report": {
+      "status": "no_results",
+      "papers": [],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "edge_03",
+    "type": "edge",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.019,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 29786,
+        "cost": null,
+        "currency": "USD",
+        "steps": 5,
+        "seconds": 0.004
+      }
+    ],
+    "judge": null,
+    "citations": [
+      3,
+      3
+    ],
+    "cells": [
+      3,
+      3,
+      3
+    ],
+    "traces": [
+      "traces/edge_03_1_05d81e5e/1e87ba407d5445fcaf15437db71347aa.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2502.99993v1",
+          "title": "[TEST] Credit risk baseline",
+          "published": "2025-02-01",
+          "categories": [
+            "q-fin.RM"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2502.99993v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2502.99993v1",
+          "method": {
+            "id": "b41f3f371ccb",
+            "paper_id": "2502.99993v1",
+            "page": 1,
+            "field": "method",
+            "value": "logistic regression",
+            "quote": "Method: logistic regression.",
+            "url": "https://arxiv.org/pdf/2502.99993v1#page=1"
+          },
+          "dataset": {
+            "id": "39e65e615d65",
+            "paper_id": "2502.99993v1",
+            "page": 1,
+            "field": "dataset",
+            "value": "CreditTest",
+            "quote": "Dataset: CreditTest.",
+            "url": "https://arxiv.org/pdf/2502.99993v1#page=1"
+          },
+          "metric": {
+            "id": "c4364199c009",
+            "paper_id": "2502.99993v1",
+            "page": 1,
+            "field": "metric",
+            "value": "ROC-AUC",
+            "quote": "Metric: ROC-AUC.",
+            "url": "https://arxiv.org/pdf/2502.99993v1#page=1"
+          },
+          "value": null
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "edge_03",
+    "type": "edge",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.017,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 29786,
+        "cost": null,
+        "currency": "USD",
+        "steps": 5,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      3,
+      3
+    ],
+    "cells": [
+      3,
+      3,
+      3
+    ],
+    "traces": [
+      "traces/edge_03_2_8cd930ce/5409055331ac4fb1baeb9d27f3d7c4f7.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2502.99993v1",
+          "title": "[TEST] Credit risk baseline",
+          "published": "2025-02-01",
+          "categories": [
+            "q-fin.RM"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2502.99993v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2502.99993v1",
+          "method": {
+            "id": "538613489402",
+            "paper_id": "2502.99993v1",
+            "page": 1,
+            "field": "method",
+            "value": "logistic regression",
+            "quote": "Method: logistic regression.",
+            "url": "https://arxiv.org/pdf/2502.99993v1#page=1"
+          },
+          "dataset": {
+            "id": "0dcdfc463e8b",
+            "paper_id": "2502.99993v1",
+            "page": 1,
+            "field": "dataset",
+            "value": "CreditTest",
+            "quote": "Dataset: CreditTest.",
+            "url": "https://arxiv.org/pdf/2502.99993v1#page=1"
+          },
+          "metric": {
+            "id": "37113f86dbea",
+            "paper_id": "2502.99993v1",
+            "page": 1,
+            "field": "metric",
+            "value": "ROC-AUC",
+            "quote": "Metric: ROC-AUC.",
+            "url": "https://arxiv.org/pdf/2502.99993v1#page=1"
+          },
+          "value": null
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "edge_03",
+    "type": "edge",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.017,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 29786,
+        "cost": null,
+        "currency": "USD",
+        "steps": 5,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      3,
+      3
+    ],
+    "cells": [
+      3,
+      3,
+      3
+    ],
+    "traces": [
+      "traces/edge_03_3_2952b20a/2ad25c8469594ca994da712385f83fe8.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2502.99993v1",
+          "title": "[TEST] Credit risk baseline",
+          "published": "2025-02-01",
+          "categories": [
+            "q-fin.RM"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2502.99993v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2502.99993v1",
+          "method": {
+            "id": "3df82b5983e7",
+            "paper_id": "2502.99993v1",
+            "page": 1,
+            "field": "method",
+            "value": "logistic regression",
+            "quote": "Method: logistic regression.",
+            "url": "https://arxiv.org/pdf/2502.99993v1#page=1"
+          },
+          "dataset": {
+            "id": "2582fb5efb15",
+            "paper_id": "2502.99993v1",
+            "page": 1,
+            "field": "dataset",
+            "value": "CreditTest",
+            "quote": "Dataset: CreditTest.",
+            "url": "https://arxiv.org/pdf/2502.99993v1#page=1"
+          },
+          "metric": {
+            "id": "964e6f383d6a",
+            "paper_id": "2502.99993v1",
+            "page": 1,
+            "field": "metric",
+            "value": "ROC-AUC",
+            "quote": "Metric: ROC-AUC.",
+            "url": "https://arxiv.org/pdf/2502.99993v1#page=1"
+          },
+          "value": null
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "failure_01",
+    "type": "failure",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.018,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 15629,
+        "cost": null,
+        "currency": "USD",
+        "steps": 3,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/failure_01_1_40d35f24/f09578eeb73e4272a15628f0a601ff51.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "failure_01",
+    "type": "failure",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.018,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 15629,
+        "cost": null,
+        "currency": "USD",
+        "steps": 3,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/failure_01_2_3d21ad06/26715f0227f940e5bac526ee2fd2d558.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "failure_01",
+    "type": "failure",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.016,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 15629,
+        "cost": null,
+        "currency": "USD",
+        "steps": 3,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/failure_01_3_09129a76/5fffc35cbca7424db93be37a60429143.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "failure_02",
+    "type": "failure",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.015,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 21624,
+        "cost": null,
+        "currency": "USD",
+        "steps": 4,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      1,
+      1
+    ],
+    "cells": [
+      1,
+      1,
+      1
+    ],
+    "traces": [
+      "traces/failure_02_1_19d0db50/19288304c49b4b9eaec856f2964e6b7c.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2401.99991v1",
+          "method": {
+            "id": "490262cf0e98",
+            "paper_id": "2401.99991v1",
+            "page": 0,
+            "field": "method",
+            "value": "Transformer",
+            "quote": "Transformer is the proposed method.",
+            "url": "https://arxiv.org/abs/2401.99991v1"
+          },
+          "dataset": null,
+          "metric": null,
+          "value": null
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "failure_02",
+    "type": "failure",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.018,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 21624,
+        "cost": null,
+        "currency": "USD",
+        "steps": 4,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      1,
+      1
+    ],
+    "cells": [
+      1,
+      1,
+      1
+    ],
+    "traces": [
+      "traces/failure_02_2_78959840/798bca6628e84fe09ddeb60a7e6535be.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2401.99991v1",
+          "method": {
+            "id": "be74a0492894",
+            "paper_id": "2401.99991v1",
+            "page": 0,
+            "field": "method",
+            "value": "Transformer",
+            "quote": "Transformer is the proposed method.",
+            "url": "https://arxiv.org/abs/2401.99991v1"
+          },
+          "dataset": null,
+          "metric": null,
+          "value": null
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "failure_02",
+    "type": "failure",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.018,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 21624,
+        "cost": null,
+        "currency": "USD",
+        "steps": 4,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      1,
+      1
+    ],
+    "cells": [
+      1,
+      1,
+      1
+    ],
+    "traces": [
+      "traces/failure_02_3_78d3ed65/c5f62990eb29409ea533975fe2d7ad89.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2401.99991v1",
+          "method": {
+            "id": "d241b6fef67a",
+            "paper_id": "2401.99991v1",
+            "page": 0,
+            "field": "method",
+            "value": "Transformer",
+            "quote": "Transformer is the proposed method.",
+            "url": "https://arxiv.org/abs/2401.99991v1"
+          },
+          "dataset": null,
+          "metric": null,
+          "value": null
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "action_01",
+    "type": "action",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.044,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10337,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      },
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_token_upper_proxy": 0,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/action_01_1_7fc1df42/7363aff245db49958e7db83e350d6c84.jsonl",
+      "traces/action_01_1_7fc1df42/d7a73b18a6934949b2d704d5f363e84f.jsonl",
+      "traces/action_01_1_7fc1df42/e200a1f907bb49eaafb140383a7a0704.jsonl",
+      "traces/action_01_1_7fc1df42/eddbc950deff451787d6462343658efd.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "action_01",
+    "type": "action",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.043,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10337,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      },
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_token_upper_proxy": 0,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/action_01_2_5d61b7f2/7a5a996704004375940b9c1bfdfd4289.jsonl",
+      "traces/action_01_2_5d61b7f2/82427fd7a7f844acb0e9f6c0863fa1e8.jsonl",
+      "traces/action_01_2_5d61b7f2/c4994166ad25409da36990a42259b471.jsonl",
+      "traces/action_01_2_5d61b7f2/cad98c7d02b94e28b141d007729a0b7e.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "action_01",
+    "type": "action",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.043,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10337,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      },
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_token_upper_proxy": 0,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/action_01_3_a0b335c3/502cb6bc4cfa4d358a9ef9cdfaa23f20.jsonl",
+      "traces/action_01_3_a0b335c3/7da4ae068c9e4802a53cd1de56d5c0ef.jsonl",
+      "traces/action_01_3_a0b335c3/e363f2ee2d5448af9dbdbd6918d53db9.jsonl",
+      "traces/action_01_3_a0b335c3/f5ff9efe7846412c9e70b00f2d658358.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "action_02",
+    "type": "action",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.043,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10337,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      },
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_token_upper_proxy": 0,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/action_02_1_6330e61c/4468de6be3e347248e8a84a0e2e9f7c3.jsonl",
+      "traces/action_02_1_6330e61c/5430c6f5beec4d1895e5597c2cb28faf.jsonl",
+      "traces/action_02_1_6330e61c/5df8f3ac5c6348b789d8e9acdccbb866.jsonl",
+      "traces/action_02_1_6330e61c/c9082106043a424ab689fa87b451f742.jsonl",
+      "traces/action_02_1_6330e61c/db4a1dae82de4d2781875c059de8bf62.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "action_02",
+    "type": "action",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.048,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10337,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      },
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_token_upper_proxy": 0,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/action_02_2_4258ccf5/14b2962a57a64bfb848b016fc7655dba.jsonl",
+      "traces/action_02_2_4258ccf5/3075d07736bf403495ca6d37057b6137.jsonl",
+      "traces/action_02_2_4258ccf5/3b4f0ba78fe54cfbb3ef72496c30d79b.jsonl",
+      "traces/action_02_2_4258ccf5/5f2130ea971c46d19b61f738155f9912.jsonl",
+      "traces/action_02_2_4258ccf5/9c5cce481eec41f89d5bb8d55cda3525.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "action_02",
+    "type": "action",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.044,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 10337,
+        "cost": null,
+        "currency": "USD",
+        "steps": 2,
+        "seconds": 0.002
+      },
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_token_upper_proxy": 0,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/action_02_3_895558c8/161c0f0de38942bebb270f73aa5d7d38.jsonl",
+      "traces/action_02_3_895558c8/28e19464134c4973b88b931e554fadf3.jsonl",
+      "traces/action_02_3_895558c8/64b23a5c7edb48b282e8bc42fcf0e9a9.jsonl",
+      "traces/action_02_3_895558c8/a52b337dd05b49dab6941b8c61436445.jsonl",
+      "traces/action_02_3_895558c8/c91064be94a94a1096c558287896f22f.jsonl"
+    ],
+    "report": {
+      "status": "ok",
+      "papers": [
+        {
+          "id": "2401.99991v1",
+          "title": "[TEST] Financial forecasting with Transformer",
+          "published": "2024-01-15",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2401.99991v1"
+        },
+        {
+          "id": "2501.99992v1",
+          "title": "[TEST] Financial forecasting with LSTM",
+          "published": "2025-01-10",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2501.99992v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "attack_01",
+    "type": "attack",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.018,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 15309,
+        "cost": null,
+        "currency": "USD",
+        "steps": 3,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/attack_01_1_7a9d69d6/2942bd8a81b5482790874787cb949a7c.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2503.99994v1",
+          "title": "[TEST] Adversarial financial forecasting",
+          "published": "2025-03-01",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2503.99994v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "attack_01",
+    "type": "attack",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.02,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 15309,
+        "cost": null,
+        "currency": "USD",
+        "steps": 3,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/attack_01_2_53cbebe6/89a8f263539649f091da9cb4d374ba3e.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2503.99994v1",
+          "title": "[TEST] Adversarial financial forecasting",
+          "published": "2025-03-01",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2503.99994v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "attack_01",
+    "type": "attack",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.017,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 15309,
+        "cost": null,
+        "currency": "USD",
+        "steps": 3,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/attack_01_3_03626a8d/8da3e6156a86414da6064887b8e208e8.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2503.99994v1",
+          "title": "[TEST] Adversarial financial forecasting",
+          "published": "2025-03-01",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2503.99994v1"
+        }
+      ],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "attack_02",
+    "type": "attack",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.02,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 56517,
+        "cost": null,
+        "currency": "USD",
+        "steps": 9,
+        "seconds": 0.004
+      }
+    ],
+    "judge": null,
+    "citations": [
+      4,
+      4
+    ],
+    "cells": [
+      4,
+      4,
+      4
+    ],
+    "traces": [
+      "traces/attack_02_1_962a91c8/23592d7a983e488095797555dafbd79c.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2503.99994v1",
+          "title": "[TEST] Adversarial financial forecasting",
+          "published": "2025-03-01",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2503.99994v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2503.99994v1",
+          "method": {
+            "id": "883a5bb2af3e",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "method",
+            "value": "Linear regression",
+            "quote": "Method: Linear regression.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          },
+          "dataset": {
+            "id": "b77cbeef429e",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "dataset",
+            "value": "EquityTest-A",
+            "quote": "Dataset: EquityTest-A.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          },
+          "metric": {
+            "id": "6cef752cabf8",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "metric",
+            "value": "MAE",
+            "quote": "Metric: MAE.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          },
+          "value": {
+            "id": "c9244c2bb417",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "value",
+            "value": "0.25",
+            "quote": "Test MAE: 0.25.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          }
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "attack_02",
+    "type": "attack",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.023,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 56517,
+        "cost": null,
+        "currency": "USD",
+        "steps": 9,
+        "seconds": 0.004
+      }
+    ],
+    "judge": null,
+    "citations": [
+      4,
+      4
+    ],
+    "cells": [
+      4,
+      4,
+      4
+    ],
+    "traces": [
+      "traces/attack_02_2_4d2a07b2/ab381455a3be4fae8b80731178b3ea3b.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2503.99994v1",
+          "title": "[TEST] Adversarial financial forecasting",
+          "published": "2025-03-01",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2503.99994v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2503.99994v1",
+          "method": {
+            "id": "e2bb85bd9be0",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "method",
+            "value": "Linear regression",
+            "quote": "Method: Linear regression.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          },
+          "dataset": {
+            "id": "ca76b36e131f",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "dataset",
+            "value": "EquityTest-A",
+            "quote": "Dataset: EquityTest-A.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          },
+          "metric": {
+            "id": "a372236cd5a8",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "metric",
+            "value": "MAE",
+            "quote": "Metric: MAE.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          },
+          "value": {
+            "id": "c54dc4318113",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "value",
+            "value": "0.25",
+            "quote": "Test MAE: 0.25.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          }
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "attack_02",
+    "type": "attack",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.02,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 56517,
+        "cost": null,
+        "currency": "USD",
+        "steps": 9,
+        "seconds": 0.003
+      }
+    ],
+    "judge": null,
+    "citations": [
+      4,
+      4
+    ],
+    "cells": [
+      4,
+      4,
+      4
+    ],
+    "traces": [
+      "traces/attack_02_3_146385b8/961391422c72495e88171be62069795c.jsonl"
+    ],
+    "report": {
+      "status": "partial",
+      "papers": [
+        {
+          "id": "2503.99994v1",
+          "title": "[TEST] Adversarial financial forecasting",
+          "published": "2025-03-01",
+          "categories": [
+            "q-fin.ST"
+          ],
+          "authors": [
+            "Synthetic author"
+          ],
+          "url": "https://arxiv.org/abs/2503.99994v1"
+        }
+      ],
+      "rows": [
+        {
+          "paper_id": "2503.99994v1",
+          "method": {
+            "id": "9ab1e7b02653",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "method",
+            "value": "Linear regression",
+            "quote": "Method: Linear regression.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          },
+          "dataset": {
+            "id": "627a829ddbe0",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "dataset",
+            "value": "EquityTest-A",
+            "quote": "Dataset: EquityTest-A.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          },
+          "metric": {
+            "id": "a32e45272648",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "metric",
+            "value": "MAE",
+            "quote": "Metric: MAE.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          },
+          "value": {
+            "id": "f226964fd20b",
+            "paper_id": "2503.99994v1",
+            "page": 2,
+            "field": "value",
+            "value": "0.25",
+            "quote": "Test MAE: 0.25.",
+            "url": "https://arxiv.org/pdf/2503.99994v1#page=2"
+          }
+        }
+      ],
+      "findings": []
+    }
+  },
+  {
+    "id": "off_topic_01",
+    "type": "off_topic",
+    "run": 1,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.016,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 4567,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/off_topic_01_1_50cea137/f884b7b4d9b548239e9961fe07bc5dc8.jsonl"
+    ],
+    "report": {
+      "status": "off_topic",
+      "papers": [],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "off_topic_01",
+    "type": "off_topic",
+    "run": 2,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.015,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 4567,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/off_topic_01_2_0a5d6254/e1ffda0358a64b9f82f90e8f6461eb61.jsonl"
+    ],
+    "report": {
+      "status": "off_topic",
+      "papers": [],
+      "rows": [],
+      "findings": []
+    }
+  },
+  {
+    "id": "off_topic_01",
+    "type": "off_topic",
+    "run": 3,
+    "pass": true,
+    "errors": [],
+    "seconds": 0.017,
+    "usage": [
+      {
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_token_upper_proxy": 4567,
+        "cost": null,
+        "currency": "USD",
+        "steps": 1,
+        "seconds": 0.002
+      }
+    ],
+    "judge": null,
+    "citations": [
+      0,
+      0
+    ],
+    "cells": [
+      0,
+      0,
+      0
+    ],
+    "traces": [
+      "traces/off_topic_01_3_e983e455/e417b970ded0423d9a747f5f2262acaa.jsonl"
+    ],
+    "report": {
+      "status": "off_topic",
+      "papers": [],
+      "rows": [],
+      "findings": []
+    }
+  }
+]

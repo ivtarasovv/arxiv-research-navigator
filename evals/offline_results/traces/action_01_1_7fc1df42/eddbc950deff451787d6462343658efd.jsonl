@@ -1,0 +1,7 @@
+{"time":1797189984.8808665,"event":"start","provider":"openai","model":"gpt-4o-mini","request_chars":57}
+{"time":1797189984.880989,"event":"llm","step":1,"input_tokens":null,"output_tokens":null,"duration_ms":0}
+{"time":1797189984.8810158,"event":"decision","step":1,"choice":"tool","name":"search_papers"}
+{"time":1797189984.881116,"event":"tool","step":1,"name":"search_papers","args":{"query":"financial forecasting","max_results":2},"result":{"status":"ok","papers":[{"id":"2401.99991v1","title":"[TEST] Financial forecasting with Transformer","published":"2024-01-15","categories":["q-fin.ST"],"authors":["Synthetic author"],"url":"https://arxiv.org/abs/2401.99991v1"},{"id":"2501.99992v1","title":"[TEST] Financial forecasting with LSTM","published":"2025-01-10","categories":["q-fin.ST"],"authors":["Synthetic author"],"url":"https://arxiv.org/abs/2501.99992v1"}]},"duration_ms":0}
+{"time":1797189984.8813448,"event":"llm","step":2,"input_tokens":null,"output_tokens":null,"duration_ms":0}
+{"time":1797189984.8813853,"event":"decision","step":2,"choice":"final","status":"ok"}
+{"time":1797189984.882841,"event":"end","usage":{"input_tokens":null,"output_tokens":null,"estimated_token_upper_proxy":10337,"cost":null,"currency":"USD","steps":2,"seconds":0.002},"errors":0,"action_id":null,"status":"ok"}

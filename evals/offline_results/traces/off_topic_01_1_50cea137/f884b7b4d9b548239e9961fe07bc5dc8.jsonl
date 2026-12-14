@@ -1,0 +1,4 @@
+{"time":1797189985.2621882,"event":"start","provider":"openai","model":"gpt-4o-mini","request_chars":20}
+{"time":1797189985.2623014,"event":"llm","step":1,"input_tokens":null,"output_tokens":null,"duration_ms":0}
+{"time":1797189985.2623458,"event":"decision","step":1,"choice":"final","status":"off_topic"}
+{"time":1797189985.2639716,"event":"end","usage":{"input_tokens":null,"output_tokens":null,"estimated_token_upper_proxy":4567,"cost":null,"currency":"USD","steps":1,"seconds":0.002},"errors":0,"action_id":null,"status":"off_topic"}
