@@ -1,0 +1,7 @@
+{"time":1797267530.044384,"event":"start","provider":"polza","model":"openai/gpt-6-luna","request_chars":76}
+{"time":1797267531.66107,"event":"llm","step":1,"phase":"agent","input_tokens":1140,"output_tokens":105,"duration_ms":1616}
+{"time":1797267531.661346,"event":"decision","step":1,"choice":"tool","name":"search_papers"}
+{"time":1797267532.236327,"event":"tool","step":1,"name":"search_papers","args":{"query":"financial sentiment analysis","date_from":"2025-01-01","date_to":"2025-12-31","max_results":2},"result":{"status":"ok","papers":[{"id":"2503.04873v1","title":"Are Large Language Models Good In-context Learners for Financial Sentiment Analysis?","published":"2025-03-06","categories":["cs.CL","cs.AI","q-fin.CP"],"authors":["Xinyu Wei","Luojia Liu"],"url":"https://arxiv.org/abs/2503.04873v1"},{"id":"2504.02429v2","title":"MulFSA: Multi-level Financial Sentiment Analysis Framework for Bond Market","published":"2025-04-03","categories":["cs.CE"],"authors":["Yiwei Liu","Junbo Wang","Lei Long","Xin Li","Ruiting Ma","Yuankai Wu","Xuebin Chen"],"url":"https://arxiv.org/abs/2504.02429v2"}]},"duration_ms":575}
+{"time":1797267533.260921,"event":"llm","step":2,"phase":"agent","input_tokens":1615,"output_tokens":42,"duration_ms":1024}
+{"time":1797267533.261188,"event":"decision","step":2,"choice":"final","status":"ok"}
+{"time":1797267533.262369,"event":"end","usage":{"input_tokens":2755,"output_tokens":147,"estimated_token_upper_proxy":15986,"cost":0.02095939,"currency":"RUB","steps":2,"seconds":3.218},"errors":0,"action_id":null,"status":"ok"}

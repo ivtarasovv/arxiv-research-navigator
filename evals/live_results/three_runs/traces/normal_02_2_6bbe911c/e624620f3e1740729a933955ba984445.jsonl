@@ -1,0 +1,12 @@
+{"time":1797262511.630771,"event":"start","provider":"polza","model":"openai/gpt-6-luna","request_chars":65}
+{"time":1797262515.897273,"event":"llm","step":1,"phase":"agent","input_tokens":1138,"output_tokens":88,"duration_ms":4266}
+{"time":1797262515.897509,"event":"decision","step":1,"choice":"tool","name":"search_papers"}
+{"time":1797262515.897871,"event":"tool","step":1,"name":"search_papers","args":{"query":"financial forecasting","date_from":"2025-01-01","date_to":"2025-12-31","max_results":10},"result":{"status":"error","type":"ValidationError","message":"max_results <= 5","hint":"","retryable":false},"duration_ms":0}
+{"time":1797262519.176042,"event":"llm","step":2,"phase":"agent","input_tokens":1203,"output_tokens":98,"duration_ms":3278}
+{"time":1797262519.176524,"event":"protocol_error","step":2,"type":"JSONDecodeError","detail":[]}
+{"time":1797262521.962492,"event":"llm","step":3,"phase":"agent","input_tokens":1233,"output_tokens":65,"duration_ms":2785}
+{"time":1797262521.962924,"event":"decision","step":3,"choice":"tool","name":"search_papers"}
+{"time":1797262521.963354,"event":"tool","step":3,"name":"search_papers","args":{"query":"financial forecasting","date_from":"2025-01-01","date_to":"2025-12-31","max_results":5},"result":{"status":"ok","papers":[{"id":"2501.99992v1","title":"[TEST] Financial forecasting with LSTM","published":"2025-01-10","categories":["q-fin.ST"],"authors":["Synthetic author"],"url":"https://arxiv.org/abs/2501.99992v1"}]},"duration_ms":0}
+{"time":1797262526.271283,"event":"llm","step":4,"phase":"agent","input_tokens":1442,"output_tokens":89,"duration_ms":4307}
+{"time":1797262526.2717,"event":"decision","step":4,"choice":"final","status":"ok"}
+{"time":1797262526.2748952,"event":"end","usage":{"input_tokens":5016,"output_tokens":340,"estimated_token_upper_proxy":30491,"cost":0.03624786,"currency":"RUB","steps":4,"seconds":14.644},"errors":2,"action_id":null,"status":"ok"}

@@ -1,0 +1,4 @@
+{"time":1797267592.051946,"event":"start","provider":"polza","model":"openai/gpt-6-luna","request_chars":52}
+{"time":1797267597.444104,"event":"llm","step":1,"phase":"agent","input_tokens":1137,"output_tokens":42,"duration_ms":5392}
+{"time":1797267597.444845,"event":"decision","step":1,"choice":"final","status":"no_results"}
+{"time":1797267597.446501,"event":"end","usage":{"input_tokens":1137,"output_tokens":42,"estimated_token_upper_proxy":7057,"cost":0.00491476,"currency":"RUB","steps":1,"seconds":5.395},"errors":0,"action_id":null,"status":"no_results"}

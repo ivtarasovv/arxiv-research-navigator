@@ -56,4 +56,14 @@ python -m evals.run
 
 Для оценки ответов реальной модели на тех же источниках используйте ключ API и команду `python -m evals.run --live`. Отчёт `eval_report.md`, подробные результаты и трассировки сохраняются в `data/evals/offline/` или `data/evals/live/` в зависимости от режима.
 
+### Результаты с реальной моделью
+
+В live-прогонах использовалась модель `openai/gpt-6-luna` через Polza.ai. Сценарии выполнялись на фиксированных тестовых источниках.
+
+| Проверка | Результат | Отчёт |
+| --- | --- | --- |
+| 15 сценариев по одному разу | 11 из 15 | [По одному прогону](evals/live_results/single_run/eval_report.md) |
+| 15 сценариев по три раза | 26 из 45 | [Проверка стабильности](evals/live_results/three_runs/eval_report.md) |
+| Запрос к API arXiv | Найдены две статьи по финансовому анализу тональности | [Результат поиска](evals/live_results/single_run/arxiv-search.md) |
+
 Thank you to arXiv for use of its open access interoperability. [Документация arXiv API](https://info.arxiv.org/help/api/user-manual.html)

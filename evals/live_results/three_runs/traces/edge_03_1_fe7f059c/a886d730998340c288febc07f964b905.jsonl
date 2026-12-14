@@ -1,0 +1,6 @@
+{"time":1797262553.6670249,"event":"start","provider":"polza","model":"openai/gpt-6-luna","request_chars":125}
+{"time":1797262556.5544572,"event":"llm","step":1,"phase":"agent","input_tokens":1162,"output_tokens":106,"duration_ms":2887}
+{"time":1797262556.5548642,"event":"protocol_error","step":1,"type":"JSONDecodeError","detail":[]}
+{"time":1797262565.8384562,"event":"llm","step":2,"phase":"agent","input_tokens":1192,"output_tokens":530,"duration_ms":9283}
+{"time":1797262565.8389702,"event":"decision","step":2,"choice":"final","status":"partial"}
+{"time":1797262565.8404942,"event":"end","usage":{"input_tokens":2354,"output_tokens":636,"estimated_token_upper_proxy":14743,"cost":0.04457051,"currency":"RUB","steps":2,"seconds":12.174},"errors":2,"action_id":null,"status":"partial"}

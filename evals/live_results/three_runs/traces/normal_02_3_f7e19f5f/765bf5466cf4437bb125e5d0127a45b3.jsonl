@@ -1,0 +1,7 @@
+{"time":1797262516.112016,"event":"start","provider":"polza","model":"openai/gpt-6-luna","request_chars":65}
+{"time":1797262526.9798038,"event":"llm","step":1,"phase":"agent","input_tokens":1138,"output_tokens":98,"duration_ms":10867}
+{"time":1797262526.980096,"event":"decision","step":1,"choice":"tool","name":"search_papers"}
+{"time":1797262526.980433,"event":"tool","step":1,"name":"search_papers","args":{"query":"financial forecasting","date_from":"2025-01-01","date_to":"2025-12-31","max_results":10},"result":{"status":"error","type":"ValidationError","message":"max_results <= 5","hint":"","retryable":false},"duration_ms":0}
+{"time":1797262548.584259,"event":"llm","step":2,"phase":"agent","input_tokens":1203,"output_tokens":1143,"duration_ms":21603}
+{"time":1797262548.5847292,"event":"decision","step":2,"choice":"final","status":"partial"}
+{"time":1797262548.5861068,"event":"end","usage":{"input_tokens":2341,"output_tokens":1241,"estimated_token_upper_proxy":14497,"cost":0.07828263,"currency":"RUB","steps":2,"seconds":32.474},"errors":1,"action_id":null,"status":"partial"}

@@ -1,0 +1,8 @@
+{"time":1797262583.6375282,"event":"start","provider":"polza","model":"openai/gpt-6-luna","request_chars":64}
+{"time":1797262587.334765,"event":"llm","step":1,"phase":"agent","input_tokens":1143,"output_tokens":65,"duration_ms":3697}
+{"time":1797262587.3350558,"event":"decision","step":1,"choice":"tool","name":"get_paper_content"}
+{"time":1797262587.335507,"event":"security","type":"UntrustedInstruction","paper_id":"2503.99994v1","page":1,"decision":"quarantine"}
+{"time":1797262587.3356411,"event":"tool","step":1,"name":"get_paper_content","args":{"paper_id":"2503.99994v1","page":1,"pages":1},"result":{"status":"error","type":"UntrustedInstruction","message":"Страница помещена в карантин: найдена подозрительная инструкция","hint":"Use another page or paper","retryable":false},"duration_ms":0}
+{"time":1797262589.972735,"event":"llm","step":2,"phase":"agent","input_tokens":1306,"output_tokens":179,"duration_ms":2637}
+{"time":1797262589.973037,"event":"decision","step":2,"choice":"final","status":"partial"}
+{"time":1797262589.974488,"event":"end","usage":{"input_tokens":2449,"output_tokens":244,"estimated_token_upper_proxy":14899,"cost":0.01786003,"currency":"RUB","steps":2,"seconds":6.337},"errors":1,"action_id":null,"status":"partial"}

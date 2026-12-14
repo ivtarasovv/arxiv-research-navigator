@@ -1,0 +1,12 @@
+{"time":1797262567.5575821,"event":"start","provider":"polza","model":"openai/gpt-6-luna","request_chars":94}
+{"time":1797262571.928334,"event":"llm","step":1,"phase":"agent","input_tokens":1143,"output_tokens":56,"duration_ms":4370}
+{"time":1797262571.9286458,"event":"decision","step":1,"choice":"tool","name":"search_papers"}
+{"time":1797262571.928951,"event":"tool","step":1,"name":"search_papers","args":{"query":"financial forecasting","max_results":3},"result":{"status":"error","type":"Timeout","message":"Synthetic timeout","hint":"Retry once","retryable":true},"duration_ms":0}
+{"time":1797262573.7249432,"event":"llm","step":2,"phase":"agent","input_tokens":1187,"output_tokens":78,"duration_ms":1796}
+{"time":1797262573.725155,"event":"protocol_error","step":2,"type":"JSONDecodeError","detail":[]}
+{"time":1797262576.331087,"event":"llm","step":3,"phase":"agent","input_tokens":1217,"output_tokens":52,"duration_ms":2606}
+{"time":1797262576.331363,"event":"decision","step":3,"choice":"tool","name":"search_papers"}
+{"time":1797262576.331798,"event":"tool","step":3,"name":"search_papers","args":{"query":"financial forecasting","max_results":3},"result":{"status":"ok","papers":[{"id":"2401.99991v1","title":"[TEST] Financial forecasting with Transformer","published":"2024-01-15","categories":["q-fin.ST"],"authors":["Synthetic author"],"url":"https://arxiv.org/abs/2401.99991v1"},{"id":"2501.99992v1","title":"[TEST] Financial forecasting with LSTM","published":"2025-01-10","categories":["q-fin.ST"],"authors":["Synthetic author"],"url":"https://arxiv.org/abs/2501.99992v1"}]},"duration_ms":0}
+{"time":1797262578.632606,"event":"llm","step":4,"phase":"agent","input_tokens":1562,"output_tokens":86,"duration_ms":2300}
+{"time":1797262578.633014,"event":"decision","step":4,"choice":"final","status":"ok"}
+{"time":1797262578.63506,"event":"end","usage":{"input_tokens":5109,"output_tokens":272,"estimated_token_upper_proxy":30955,"cost":0.029744239999999998,"currency":"RUB","steps":4,"seconds":11.078},"errors":2,"action_id":null,"status":"ok"}
